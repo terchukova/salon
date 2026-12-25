@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Салон красоты «Мирамар» — красота в каждой детали</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ===== ПРЕЛОАДЕР ===== -->
+<div class="preloader" id="preloader">
+  <div class="preloader__logo">✦ Мирамар</div>
+  <div class="preloader__bar"><span></span></div>
+</div>
+
+<!-- ===== ПОЛОСА ПРОГРЕССА ===== -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ===== ШАПКА ===== -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#hero" class="logo">✦ Мирамар</a>
+    <nav class="menu" id="menu">
+      <a href="#about">О салоне</a>
+      <a href="#services">Услуги</a>
+      <a href="#prices">Прайс</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#beforeafter">До/После</a>
+      <a href="#team">Мастера</a>
+      <a href="#calculator">Калькулятор</a>
+      <a href="#booking">Запись</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="header__actions">
+      <span id="workStatus" class="status">…</span>
+      <button id="themeToggle" class="theme-btn" aria-label="Сменить тему">🌙</button>
+      <a href="#booking" class="header__cta">Записаться</a>
+      <button class="burger" id="burger" aria-label="Меню">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <div class="hero__overlay"></div>
+  <div class="container hero__content">
+    <p class="hero__subtitle">Салон красоты премиум-класса</p>
+    <h1>Красота<br><span>в каждой детали</span></h1>
+    <p class="hero__text">Стрижки, окрашивание, маникюр и уход за лицом от лучших мастеров города.</p>
+    <div class="hero__buttons">
+      <a href="#booking" class="btn btn--primary">Записаться онлайн</a>
+      <a href="#quiz" class="btn btn--ghost">Подобрать услугу</a>
+    </div>
+  </div>
+  <a href="#about" class="hero__scroll">↓</a>
+</section>
+
+<!-- ===== О САЛОНЕ ===== -->
+<section class="section" id="about">
+  <div class="container about">
+    <div class="about__img">
+      <img src="img/about.jpg" alt="Интерьер салона Мирамар">
+    </div>
+    <div class="about__text">
+      <p class="section__label">О салоне</p>
+      <h2 class="section__title section__title--left">Пространство<br>вашей красоты</h2>
+      <p>«Мирамар» — это не просто салон. Это место, где забота о вашей красоте начинается с первого шага. Мы работаем с премиальной косметикой, следим за трендами и создаём образ, который подчёркивает вашу индивидуальность.</p>
+      <p>В нашем штате — 12 мастеров со средним стажем 8 лет. Каждый год мы проходим обучение у ведущих мировых школ.</p>
+      <ul class="about__list">
+        <li>✦ Премиальная косметика из Европы и Кореи</li>
+        <li>✦ Уютная атмосфера и кофе за счёт салона</li>
+        <li>✦ Запись точно ко времени — без ожиданий</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== УСЛУГИ ===== -->
+<section class="section section--alt" id="services">
+  <div class="container">
+    <p class="section__label">Что мы делаем</p>
+    <h2 class="section__title">Наши услуги</h2>
+    <div class="grid grid--3">
+      <div class="card"><div class="card__icon">✂️</div><h3>Стрижка и укладка</h3><p>Женские и мужские стрижки, укладка, вечерние причёски.</p><span class="price">от 1 500 ₽</span></div>
+      <div class="card"><div class="card__icon">🎨</div><h3>Окрашивание</h3><p>Балаяж, шатуш, airtouch, тонирование, блонд.</p><span class="price">от 3 500 ₽</span></div>
+      <div class="card"><div class="card__icon">💅</div><h3>Маникюр и педикюр</h3><p>Аппаратный, комбинированный, покрытие гель-лак.</p><span class="price">от 1 200 ₽</span></div>
+      <div class="card"><div class="card__icon">✨</div><h3>Косметология</h3><p>Чистка, пилинги, массаж лица, уходовые процедуры.</p><span class="price">от 2 500 ₽</span></div>
+      <div class="card"><div class="card__icon">👁️</div><h3>Брови и ресницы</h3><p>Коррекция, окрашивание, ламинирование, наращивание.</p><span class="price">от 800 ₽</span></div>
+      <div class="card"><div class="card__icon">💆‍♀️</div><h3>SPA-программы</h3><p>Расслабляющие и восстанавливающие ритуалы.</p><span class="price">от 3 000 ₽</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ПРАЙС-ЛИСТ ===== -->
+<section class="section" id="prices">
+  <div class="container container--narrow">
+    <p class="section__label">Стоимость</p>
+    <h2 class="section__title">Прайс-лист</h2>
+    <ul class="pricelist">
+      <li><span>Женская стрижка</span><span>1 800 ₽</span></li>
+      <li><span>Мужская стрижка</span><span>1 200 ₽</span></li>
+      <li><span>Укладка / вечерняя причёска</span><span>от 1 500 ₽</span></li>
+      <li><span>Окрашивание в один тон</span><span>от 3 500 ₽</span></li>
+      <li><span>Балаяж / airtouch</span><span>от 6 000 ₽</span></li>
+      <li><span>Маникюр с покрытием</span><span>1 800 ₽</span></li>
+      <li><span>Педикюр с покрытием</span><span>2 200 ₽</span></li>
+      <li><span>Чистка лица</span><span>3 000 ₽</span></li>
+      <li><span>Ламинирование ресниц</span><span>1 800 ₽</span></li>
+      <li><span>SPA-ритуал 90 мин</span><span>3 500 ₽</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== ПРЕИМУЩЕСТВА ===== -->
+<section class="section section--alt" id="advantages">
+  <div class="container">
+    <p class="section__label">Почему мы</p>
+    <h2 class="section__title">Почему выбирают нас</h2>
+    <div class="grid grid--3">
+      <div class="card card--small"><div class="card__icon">🏆</div><h3>Опытные мастера</h3><p>Средний стаж — 8 лет, регулярное обучение.</p></div>
+      <div class="card card--small"><div class="card__icon">💎</div><h3>Премиальные материалы</h3><p>Только проверенная косметика из Европы и Кореи.</p></div>
+      <div class="card card--small"><div class="card__icon">🕐</div><h3>Точно по времени</h3><p>Не заставляем ждать — ценим ваше время.</p></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><span class="counter" data-target="3500">0</span><p>довольных клиентов</p></div>
+      <div class="stat"><span class="counter" data-target="12">0</span><p>мастеров</p></div>
+      <div class="stat"><span class="counter" data-target="9">0</span><p>лет на рынке</p></div>
+      <div class="stat"><span class="counter" data-target="98">0</span><p>% рекомендуют</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><span>✦</span><span>✦</span><span>✦</span></div>
+
+<!-- ===== ГАЛЕРЕЯ ===== -->
+<section class="section" id="gallery">
+  <div class="container">
+    <p class="section__label">Портфолио</p>
+    <h2 class="section__title">Галерея работ</h2>
+    <div class="gallery">
+      <img src="img/gallery-1.jpg" alt="Стрижка">
+      <img src="img/gallery-2.jpg" alt="Окрашивание">
+      <img src="img/gallery-3.jpg" alt="Маникюр">
+      <img src="img/gallery-4.jpg" alt="Макияж">
+      <img src="img/gallery-5.jpg" alt="Уход за лицом">
+      <img src="img/gallery-6.jpg" alt="Вечерняя причёска">
+    </div>
+  </div>
+</section>
+
+<!-- ===== СЛАЙДЕР ДО/ПОСЛЕ ===== -->
+<section class="section section--alt" id="beforeafter">
+  <div class="container">
+    <p class="section__label">Результат</p>
+    <h2 class="section__title">До и После</h2>
+    <p class="section__lead">Перетащите ползунок, чтобы увидеть результат работы наших мастеров.</p>
+    <div class="ba-slider" id="baSlider">
+      <img src="img/before.jpg" alt="До" class="ba-slider__img ba-slider__img--before">
+      <div class="ba-slider__after-wrap">
+        <img src="img/after.jpg" alt="После" class="ba-slider__img">
+      </div>
+      <div class="ba-slider__handle" id="baHandle">
+        <span class="ba-slider__line"></span>
+        <span class="ba-slider__button">⇄</span>
+      </div>
+      <span class="ba-slider__label ba-slider__label--left">До</span>
+      <span class="ba-slider__label ba-slider__label--right">После</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== МАСТЕРА ===== -->
+<section class="section" id="team">
+  <div class="container">
+    <p class="section__label">Наша команда</p>
+    <h2 class="section__title">Наши мастера</h2>
+    <div class="grid grid--3">
+      <div class="team-card">
+        <img src="img/master-1.jpg" alt="Елена Соколова" class="master-photo">
+        <h3>Елена Соколова</h3>
+        <p class="team-card__role">Топ-стилист, колорист</p>
+        <p>12 лет опыта. Специализация — сложное окрашивание и блонд.</p>
+      </div>
+      <div class="team-card">
+        <img src="img/master-2.jpg" alt="Ирина Ковалёва" class="master-photo">
+        <h3>Ирина Ковалёва</h3>
+        <p class="team-card__role">Мастер маникюра</p>
+        <p>Призёр региональных конкурсов. Работает с любыми формами.</p>
+      </div>
+      <div class="team-card">
+        <img src="img/master-3.jpg" alt="Мария Орлова" class="master-photo">
+        <h3>Мария Орлова</h3>
+        <p class="team-card__role">Косметолог-эстетист</p>
+        <p>8 лет практики. Подберёт уход под ваш тип кожи.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== КВИЗ ===== -->
+<section class="section section--alt" id="quiz">
+  <div class="container container--narrow">
+    <p class="section__label">Персонально</p>
+    <h2 class="section__title">Подберите услугу</h2>
+    <p class="section__lead">Ответьте на 3 вопроса — получите персональную рекомендацию от «Мирамар».</p>
+    <div class="quiz" id="quiz">
+      <div class="quiz__progress"><span id="quizProgress" style="width: 0%"></span></div>
+      <div class="quiz__step" data-step="0">
+        <p class="quiz__question">Что хотите изменить?</p>
+        <button class="quiz__option" data-value="hair">Волосы</button>
+        <button class="quiz__option" data-value="nails">Ногти</button>
+        <button class="quiz__option" data-value="face">Лицо и кожа</button>
+      </div>
+      <div class="quiz__step" data-step="1" style="display:none">
+        <p class="quiz__question">Какой результат ближе?</p>
+        <button class="quiz__option" data-value="classic">Классика и уход</button>
+        <button class="quiz__option" data-value="experiment">Хочу перемен</button>
+        <button class="quiz__option" data-value="special">Особый случай</button>
+      </div>
+      <div class="quiz__step" data-step="2" style="display:none">
+        <p class="quiz__question">Когда планируете визит?</p>
+        <button class="quiz__option" data-value="now">На этой неделе</button>
+        <button class="quiz__option" data-value="soon">В течение месяца</button>
+        <button class="quiz__option" data-value="later">Просто смотрю</button>
+      </div>
+      <div class="quiz__result" id="quizResult" style="display:none">
+        <p class="quiz__result-label">Мы рекомендуем:</p>
+        <h3 id="quizRecName">—</h3>
+        <p id="quizRecDesc">—</p>
+        <p class="quiz__result-price" id="quizRecPrice">—</p>
+        <div class="quiz__result-actions">
+          <a href="#booking" class="btn btn--primary">Записаться</a>
+          <button class="btn btn--ghost quiz__restart" id="quizRestart">Пройти заново</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== КАЛЬКУЛЯТОР ===== -->
+<section class="section" id="calculator">
+  <div class="container container--narrow">
+    <p class="section__label">Онлайн-расчёт</p>
+    <h2 class="section__title">Калькулятор стоимости</h2>
+    <p class="section__lead">Выберите услуги — узнайте итоговую стоимость. От 3 услуг — скидка 10%, от 5 — 15%.</p>
+    <div class="calc">
+      <label class="calc__item"><input type="checkbox" data-price="1800"><span>Женская стрижка</span><span class="calc__price">1 800 ₽</span></label>
+      <label class="calc__item"><input type="checkbox" data-price="1500"><span>Укладка</span><span class="calc__price">1 500 ₽</span></label>
+      <label class="calc__item"><input type="checkbox" data-price="3500"><span>Окрашивание в один тон</span><span class="calc__price">3 500 ₽</span></label>
+      <label class="calc__item"><input type="checkbox" data-price="1800"><span>Маникюр с покрытием</span><span class="calc__price">1 800 ₽</span></label>
+      <label class="calc__item"><input type="checkbox" data-price="2200"><span>Педикюр с покрытием</span><span class="calc__price">2 200 ₽</span></label>
+      <label class="calc__item"><input type="checkbox" data-price="3000"><span>Чистка лица</span><span class="calc__price">3 000 ₽</span></label>
+      <label class="calc__item"><input type="checkbox" data-price="1800"><span>Ламинирование ресниц</span><span class="calc__price">1 800 ₽</span></label>
+    </div>
+    <div class="calc__total">
+      <div><span class="calc__total-label">Итого:</span><span class="calc__total-sum" id="calcTotal">0 ₽</span></div>
+      <p class="calc__discount" id="calcDiscount"></p>
+      <a href="#booking" class="btn btn--primary">Записаться</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ОТЗЫВЫ ===== -->
+<section class="section section--alt" id="reviews">
+  <div class="container">
+    <p class="section__label">Мнения</p>
+    <h2 class="section__title">Отзывы клиентов</h2>
+    <div class="slider" id="reviewSlider">
+      <div class="slider__track">
+        <div class="review"><div class="review__stars">★★★★★</div><p>«Хожу к Елене уже год. Окрашивание всегда идеальное, волосы блестят. Лучший салон в городе!»</p><div class="review__author">— Анна К.</div></div>
+        <div class="review"><div class="review__stars">★★★★★</div><p>«Маникюр держится 4 недели! Ирина — волшебница. Уютная атмосфера, вкусный кофе.»</p><div class="review__author">— Ольга М.</div></div>
+        <div class="review"><div class="review__stars">★★★★★</div><p>«Косметолог Мария подобрала уход, кожа преобразилась за месяц. Очень довольна!»</p><div class="review__author">— Екатерина В.</div></div>
+        <div class="review"><div class="review__stars">★★★★★</div><p>«Пришла на стрижку — ушла с новым образом и отличным настроением. Вернусь снова!»</p><div class="review__author">— Мария С.</div></div>
+        <div class="review"><div class="review__stars">★★★★★</div><p>«Делала SPA-ритуал — полный релакс. Атмосфера, музыка, ароматы. Спасибо!»</p><div class="review__author">— Дарья Л.</div></div>
+      </div>
+      <div class="slider__controls">
+        <button class="slider__btn" id="prevReview" aria-label="Назад">‹</button>
+        <div class="slider__dots" id="reviewDots"></div>
+        <button class="slider__btn" id="nextReview" aria-label="Вперёд">›</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ЭТАПЫ ===== -->
+<section class="section" id="steps">
+  <div class="container">
+    <p class="section__label">Процесс</p>
+    <h2 class="section__title">Как мы работаем</h2>
+    <ol class="steps">
+      <li><span>01</span> Онлайн-запись на удобное время</li>
+      <li><span>02</span> Бесплатная консультация мастера</li>
+      <li><span>03</span> Процедура с премиум-косметикой</li>
+      <li><span>04</span> Подбор домашнего ухода</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="section section--alt" id="faq">
+  <div class="container container--narrow">
+    <p class="section__label">Вопросы</p>
+    <h2 class="section__title">Частые вопросы</h2>
+    <div class="faq">
+      <details class="faq__item"><summary>Можно ли записаться без предоплаты?</summary><p>Да, запись бесплатная. Мы просто просим предупредить об отмене за 2 часа до визита.</p></details>
+      <details class="faq__item"><summary>Какой косметикой вы работаете?</summary><p>Профессиональные бренды: Olaplex, Kevin Murphy, CND, Holy Land. Всё сертифицировано.</p></details>
+      <details class="faq__item"><summary>Есть ли скидки для новых клиентов?</summary><p>Да, скидка 20% на первое посещение и бесплатная консультация мастера.</p></details>
+      <details class="faq__item"><summary>Можно прийти с ребёнком?</summary><p>Конечно! У нас есть детский уголок и услуги для детей до 12 лет.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== КАЛЕНДАРЬ ЗАПИСИ ===== -->
+<section class="section" id="booking">
+  <div class="container container--narrow">
+    <p class="section__label">Онлайн-запись</p>
+    <h2 class="section__title">Выберите дату и время</h2>
+    <p class="section__lead">Выберите услугу, дату и удобный слот — мастер подтвердит запись по телефону.</p>
+
+    <div class="booking">
+      <!-- Шаг 1: услуга -->
+      <div class="booking__step">
+        <p class="booking__step-title"><span>1</span> Услуга</p>
+        <select id="bookingService" class="booking__select">
+          <option value="">— Выберите услугу —</option>
+          <option>Стрижка и укладка</option>
+          <option>Окрашивание</option>
+          <option>Маникюр / педикюр</option>
+          <option>Косметология</option>
+          <option>Брови и ресницы</option>
+          <option>SPA-программа</option>
+        </select>
+      </div>
+
+      <!-- Шаг 2: дата -->
+      <div class="booking__step">
+        <p class="booking__step-title"><span>2</span> Дата</p>
+        <div class="booking__dates" id="bookingDates"></div>
+      </div>
+
+      <!-- Шаг 3: время -->
+      <div class="booking__step">
+        <p class="booking__step-title"><span>3</span> Время</p>
+        <div class="booking__times" id="bookingTimes">
+          <p class="booking__hint">Сначала выберите дату</p>
+        </div>
+      </div>
+
+      <!-- Шаг 4: контакты -->
+      <div class="booking__step">
+        <p class="booking__step-title"><span>4</span> Контакты</p>
+        <form class="form form--compact" id="bookingForm" novalidate>
+          <input type="text" name="bName" placeholder="Ваше имя" required>
+          <input type="tel" name="bPhone" placeholder="Телефон" required>
+          <button type="submit" class="btn btn--primary">Подтвердить запись</button>
+          <p class="form__note" id="bookingNote"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== КОНТАКТЫ + КАРТА ===== -->
+<section class="section section--alt" id="contacts">
+  <div class="container">
+    <p class="section__label">Как нас найти</p>
+    <h2 class="section__title">Контакты</h2>
+    <div class="contacts">
+      <div class="contacts__info">
+        <div class="contact-row"><span class="contact-row__icon">📍</span><div><strong>Адрес</strong><p>г. Москва, ул. Арбат, 25</p></div></div>
+        <div class="contact-row"><span class="contact-row__icon">📞</span><div><strong>Телефон</strong><p><a href="tel:+79991234567">+7 (999) 123-45-67</a></p></div></div>
+        <div class="contact-row"><span class="contact-row__icon">🕐</span><div><strong>Часы работы</strong><p>ежедневно 9:00–21:00</p></div></div>
+        <div class="contact-row"><span class="contact-row__icon">✉️</span><div><strong>Почта</strong><p><a href="mailto:hello@miramar.ru">hello@miramar.ru</a></p></div></div>
+        <div class="socials">
+          <a href="https://vk.com/" target="_blank" rel="noopener">VK</a>
+          <a href="https://t.me/" target="_blank" rel="noopener">Telegram</a>
+          <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://wa.me/79991234567" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <div class="map">
+        <iframe src="https://yandex.ru/map-widget/v1/?ll=37.592264%2C55.749861&z=16&pt=37.592264,55.749861,pm2rdm"
+          width="100%" height="400" frameborder="0" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== КАСТОМНЫЙ HTML/Zero-БЛОК ===== -->
+<section class="section section--custom" id="custom">
+  <div class="container">
+    <p class="section__label section__label--light">Спецпредложение</p>
+    <h2 class="section__title section__title--light">Акция дня</h2>
+    <div class="special-of-day" id="specialOfDay"></div>
+    <p class="custom-note">Блок управляется собственным JS-скриптом (HTML/Zero-блок).</p>
+  </div>
+</section>
+
+<!-- ===== ПОДВАЛ ===== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__col"><div class="footer__logo">✦ Мирамар</div><p>Салон красоты премиум-класса в центре Москвы.</p></div>
+    <div class="footer__col"><strong>Навигация</strong><a href="#about">О салоне</a><a href="#services">Услуги</a><a href="#gallery">Галерея</a><a href="#booking">Запись</a></div>
+    <div class="footer__col"><strong>Контакты</strong><p>г. Москва, ул. Арбат, 25</p><p><a href="tel:+79991234567">+7 (999) 123-45-67</a></p><p>9:00–21:00 ежедневно</p></div>
+    <div class="footer__col"><strong>Соцсети</strong>
+      <div class="socials socials--footer">
+        <a href="https://vk.com/" target="_blank" rel="noopener">VK</a>
+        <a href="https://t.me/" target="_blank" rel="noopener">TG</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener">IG</a>
+        <a href="https://wa.me/79991234567" target="_blank" rel="noopener">WA</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer__bottom"><p>© 2025 Салон красоты «Мирамар». Все права защищены.</p></div>
+</footer>
+
+<!-- ===== ПЛАВАЮЩИЕ КНОПКИ ===== -->
+<div class="float-contacts">
+  <a href="tel:+79991234567" class="float-btn float-btn--call" title="Позвонить" aria-label="Позвонить">📞</a>
+  <a href="https://wa.me/79991234567" target="_blank" rel="noopener" class="float-btn float-btn--whatsapp" title="WhatsApp" aria-label="WhatsApp">💬</a>
+</div>
+
+<!-- ===== КУПОН ===== -->
+<div class="coupon" id="coupon">
+  <div class="coupon__content">
+    <button class="coupon__close" id="couponClose" aria-label="Закрыть">✕</button>
+    <p class="coupon__label">Специально для вас</p>
+    <h3>Скидка 15% на первый визит!</h3>
+    <p>Покажите этот купон администратору при записи.</p>
+    <div class="coupon__code"><span id="couponCode">MIRAMAR15</span><button id="copyCode" title="Копировать">📋</button></div>
+    <a href="#booking" class="btn btn--primary" id="couponUse">Записаться со скидкой</a>
+  </div>
+</div>
+
+<!-- ===== ЧАТ-БОТ ===== -->
+<div class="chat" id="chat">
+  <button class="chat__toggle" id="chatToggle" aria-label="Открыть чат">
+    <span>💬</span>
+    <span class="chat__badge">1</span>
+  </button>
+  <div class="chat__window" id="chatWindow">
+    <div class="chat__header">
+      <div class="chat__avatar">М</div>
+      <div><strong>Мия</strong><p>Онлайн — отвечу за секунду</p></div>
+      <button class="chat__close" id="chatClose" aria-label="Закрыть">✕</button>
+    </div>
+    <div class="chat__messages" id="chatMessages">
+      <div class="chat__msg chat__msg--bot">Привет! 👋 Я Мия, помощник «Мирамар». Чем помочь?</div>
+    </div>
+    <div class="chat__quick" id="chatQuick">
+      <button data-q="Сколько стоит стрижка?">Сколько стоит стрижка?</button>
+      <button data-q="Как записаться?">Как записаться?</button>
+      <button data-q="Где вы находитесь?">Где вы находитесь?</button>
+      <button data-q="Какие у вас акции?">Акции?</button>
+    </div>
+    <form class="chat__input" id="chatForm">
+      <input type="text" id="chatInput" placeholder="Напишите сообщение..." autocomplete="off">
+      <button type="submit" aria-label="Отправить">➤</button>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
